@@ -1,0 +1,15 @@
+#container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 480px;
+    margin-right: auto;
+    margin-left: auto;
+    padding: 0;
+}
+
+.square {
+    border: 1px solid black;
+    width: 30px;
+    height: 30px;
+}
