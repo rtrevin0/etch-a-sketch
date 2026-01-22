@@ -1,6 +1,6 @@
 #container {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     flex-wrap: wrap;
     align-items: stretch;
     justify-content: stretch;
@@ -10,6 +10,11 @@
     max-height: 600px;
     margin: 10rem auto;
     padding: 5px;
+}
+
+.grid-row {
+    display: flex;
+    flex-direction: row;
 }
 
 .grid-cell {
