@@ -1,5 +1,12 @@
-function addColor(event) {
-    event.target.style.backgroundColor = 'black';
+function color(event) {
+    event.target.style.backgroundColor = randomRGBColor();
+}
+
+function randomRGBColor() {
+    const r = Math.floor(Math.random() * 256);
+    const g = Math.floor(Math.random() * 256);
+    const b = Math.floor(Math.random() * 256);
+    return `rgb(${r}, ${g}, ${b})`;
 }
 
 function createGrid(size) {
@@ -11,7 +18,7 @@ function createGrid(size) {
         for (let j = 0; j < size; j++) {
             let gridCell = document.createElement('div');
             gridCell.classList.add('grid-cell');
-            gridCell.addEventListener('mouseover', addColor);
+            gridCell.addEventListener('mouseover', color);
             gridRow.appendChild(gridCell);
         }
     }
